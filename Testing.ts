@@ -1,4 +1,4 @@
 
 function testing_function(): void {
-    console.log("This is a testing function.");
+    console.log("We have now changed the branch!");
 }
